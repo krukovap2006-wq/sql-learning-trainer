@@ -1,0 +1,12 @@
+test_catalog (test_postgres.Integration.test_catalog) ... ok
+test_input_policy (test_postgres.Integration.test_input_policy) ... ok
+test_limit (test_postgres.Integration.test_limit) ... ok
+test_read (test_postgres.Integration.test_read) ... ok
+test_role_permissions (test_postgres.Integration.test_role_permissions) ... ok
+test_timeout (test_postgres.Integration.test_timeout) ... ok
+test_write (test_postgres.Integration.test_write) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.059s
+
+OK

@@ -1,0 +1,19 @@
+test_allowed (test_core.Tests.test_allowed) ... ok
+test_bool (test_core.Tests.test_bool) ... ok
+test_catalog (test_core.Tests.test_catalog) ... ok
+test_distinct (test_core.Tests.test_distinct) ... ok
+test_empty (test_core.Tests.test_empty) ... ok
+test_filter (test_core.Tests.test_filter) ... ok
+test_length (test_core.Tests.test_length) ... ok
+test_null (test_core.Tests.test_null) ... ok
+test_number (test_core.Tests.test_number) ... ok
+test_order (test_core.Tests.test_order) ... ok
+test_permutation (test_core.Tests.test_permutation) ... ok
+test_tokens (test_core.Tests.test_tokens) ... ok
+test_width (test_core.Tests.test_width) ... ok
+test_write (test_core.Tests.test_write) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.020s
+
+OK

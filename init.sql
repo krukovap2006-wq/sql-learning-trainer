@@ -1,0 +1,12 @@
+CREATE ROLE learner LOGIN PASSWORD 'learner_pass' CONNECTION LIMIT 3;
+REVOKE ALL ON DATABASE trainer FROM PUBLIC;
+REVOKE ALL ON SCHEMA public FROM PUBLIC;
+GRANT CONNECT ON DATABASE trainer TO learner;
+GRANT USAGE ON SCHEMA public TO learner;
+GRANT SELECT ON departments,students,courses,enrollments TO learner;
+ALTER ROLE learner SET default_transaction_read_only=on;
+ALTER ROLE learner SET statement_timeout='800ms';
+ALTER ROLE learner SET lock_timeout='300ms';
+ALTER ROLE learner SET idle_in_transaction_session_timeout='3s';
+ALTER ROLE learner SET work_mem='1MB';
+ALTER ROLE learner SET temp_file_limit='8MB';
