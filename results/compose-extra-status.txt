@@ -1,0 +1,4 @@
+NAME                         IMAGE                   COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+uk_course23_extra-app-1      uk_course23_extra-app   "sleep infinity"         app       19 seconds ago   Up 5 seconds (healthy)    
+uk_course23_extra-backup-1   postgres:16             "sh /backup.sh"          backup    42 seconds ago   Up 38 seconds (healthy)   5432/tcp
+uk_course23_extra-db-1       postgres:16             "docker-entrypoint.s…"   db        20 seconds ago   Up 9 seconds (healthy)    127.0.0.1:55424->5432/tcp

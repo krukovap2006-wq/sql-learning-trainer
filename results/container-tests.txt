@@ -1,0 +1,26 @@
+test_allowed (test_core.Tests.test_allowed) ... ok
+test_bool (test_core.Tests.test_bool) ... ok
+test_catalog (test_core.Tests.test_catalog) ... ok
+test_distinct (test_core.Tests.test_distinct) ... ok
+test_empty (test_core.Tests.test_empty) ... ok
+test_filter (test_core.Tests.test_filter) ... ok
+test_length (test_core.Tests.test_length) ... ok
+test_null (test_core.Tests.test_null) ... ok
+test_number (test_core.Tests.test_number) ... ok
+test_order (test_core.Tests.test_order) ... ok
+test_permutation (test_core.Tests.test_permutation) ... ok
+test_tokens (test_core.Tests.test_tokens) ... ok
+test_width (test_core.Tests.test_width) ... ok
+test_write (test_core.Tests.test_write) ... ok
+test_catalog (test_postgres.Integration.test_catalog) ... ok
+test_input_policy (test_postgres.Integration.test_input_policy) ... ok
+test_limit (test_postgres.Integration.test_limit) ... ok
+test_read (test_postgres.Integration.test_read) ... ok
+test_role_permissions (test_postgres.Integration.test_role_permissions) ... ok
+test_timeout (test_postgres.Integration.test_timeout) ... ok
+test_write (test_postgres.Integration.test_write) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.076s
+
+OK
